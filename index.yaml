@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  jash:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-11-28T15:15:31.8101199+05:30"
+    description: A Helm chart for Kubernetes
+    digest: c9929e883e95330129710f797cd8b2b7fe98c16672228c9a51c9a54d2f2bc337
+    name: jash
+    type: application
+    urls:
+    - jash-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-11-28T15:15:31.8016151+05:30"
